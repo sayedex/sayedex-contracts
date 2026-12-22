@@ -1,0 +1,24 @@
+# Environment and secrets
+.env
+.env.*
+!.env.example
+*.pem
+*.key
+*.p12
+*.keystore
+.DS_Store
+
+# Dependencies and generated build output
+node_modules/
+lib/
+out/
+artifacts/
+cache/
+coverage/
+coverage.json
+dist/
+build/
+
+# Local editor state
+.idea/
+.vscode/

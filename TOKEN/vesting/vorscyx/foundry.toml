@@ -1,0 +1,7 @@
+[profile.default]
+src = "src"
+out = "out"
+libs = ["lib"]
+auto_detect_solc = true
+
+# Add project-specific remappings and compiler settings after reviewing imports.

@@ -1,0 +1,13 @@
+# Local environment and editor files
+.env
+.vscode/
+.idea/
+.openzeppelin/
+
+# Generated dependencies and build output
+node_modules/
+build/
+artifacts/
+cache/
+coverage/
+coverage.json
